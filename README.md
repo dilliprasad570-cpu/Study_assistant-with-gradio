@@ -62,7 +62,7 @@ Built with Python, Gradio, and NVIDIA's GPT API.
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/dilliprasad570-cpu/Study_assistant-with-gradio.git
+git clone https://github.com/your_username/Study_assistant-with-gradio.git
 cd Study_assistant-with-gradio
 ```
 
